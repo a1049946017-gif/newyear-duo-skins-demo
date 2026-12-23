@@ -24,3 +24,4 @@ $('#state').onchange=e=>{const v=e.target.value;Object.assign(state,{h:['h','bot
 window.addEventListener('storage',e=>{if(e.key===KEY){try{Object.assign(state,JSON.parse(e.newValue||'{}'));render()}catch{}}});
 function resize(){const scale=Math.min(innerWidth/1600,innerHeight/900);$('#scene').style.transform=`scale(${scale})`;$('#viewport').style.width=1600*scale+'px';$('#viewport').style.height=900*scale+'px';$('#viewport').style.marginTop=Math.max(0,(innerHeight-900*scale)/2)+'px'}window.addEventListener('resize',resize);resize();render();
 
+
