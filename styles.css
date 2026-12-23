@@ -2,3 +2,4 @@
 #demo[open]{left:12px;right:auto;max-height:90vh;overflow-y:auto}
 .art{height:355px}.heading{height:128px}.footnote{margin-top:12px}
 html,body{height:100%;overflow:hidden}
+.wear{min-width:140px}.owned{display:none!important}
